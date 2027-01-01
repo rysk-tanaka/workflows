@@ -1,5 +1,5 @@
 {
   "$schema": "https://docs.renovatebot.com/renovate-schema.json",
-  "extends": ["github>rysk-tanaka/workflows#c7aa9e418f4cac6a86cfb28655c4c929e7e84b9d", "group:allNonMajor", ":enablePreCommit"],
+  "extends": ["github>rysk-tanaka/workflows#aa775570e4ae2d9f58d2e4e9f7361b2819244a16", "group:allNonMajor", ":enablePreCommit"],
   "enabledManagers": ["github-actions", "pre-commit", "custom.regex"]
 }

@@ -1,0 +1,6 @@
+paths:
+  .github/workflows/release-on-version-change.yml:
+    ignore:
+      # actionlint 1.7.12 rejects job.workflow_sha although GitHub documents it. The fix is
+      # tracked in rhysd/actionlint#705, with no release in sight.
+      - 'property "workflow_sha" is not defined in object type'
